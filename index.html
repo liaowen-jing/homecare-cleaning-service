@@ -1,105 +1,221 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>HomeCare Cleaning Services</title>
+
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+
 <header>
     <button id="menu-toggle" aria-label="Toggle navigation">
         &#9776;
     </button>
-<nav id="navigation">
-<ul>
-<li><a href="#hore">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#servises">Services</a></li>
-<li><a href="#pricing">Pricing</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
+
+    <nav id="navigation">
+        <ul>
+            <li><a href=" ">Home</a ></li>
+            <li><a href="#about">About</a ></li>
+            <li><a href="#services">Services</a ></li>
+            <li><a href="#pricing">Pricing</a ></li>
+            <li><a href="#calculator">Calculator</a ></li>
+            <li><a href="#contact">Contact</a ></li>
+        </ul>
+    </nav>
 </header>
 
 <main>
-<section id="hero">
-<h1>Professional Home Cleaning Services</h1>
-<p>Enjoy a cleaner, healthier and more comfortable home.</p >
-<button>Book Now</button>
-</section>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <h1>Professional Home Cleaning Services</h1>
+
+        <p>
+            Enjoy a cleaner, healthier and more comfortable home.
+        </p >
+
+        <a href="#contact">Book Now</a >
+    </section>
 
 
-<section id="about">
-<h2>Welcome to Professional home Cleaning Services </h2>
-<p></p>
-<img src="./images/cleaning.jpg" alt="Cleaning service">
-</section>
+    <!-- About Section -->
+    <section id="about">
+        <h2>Welcome to Professional Home Cleaning Services</h2>
 
-<section id="services">
-<article>
-<h3>General cleaning service</h3>
-<p>Including cleaning the bathroom, car garage and living room.</p>
-</article>
+        <p>
+            We provide reliable and professional home cleaning services
+            to make your home cleaner and more comfortable.
+        </p >
 
-<article>
-<h3>Medium cleaning suit</h3>
-<p>We will clean the place you want to clean for you.</p>
-</article>
+        <img src="./images/cleaning.jpg" alt="Cleaning service">
+    </section>
 
-<article>
-<h3>Advanced cleaning service</h3>
-<p>We will clean your house for you and change your clean and tidy environment.</p>
-</article>
-</section>
 
-<section id="pricing">
-<ul>
-<li>RM25.00</li>
-<li>RM250.00</li>
-<li>RM400.00</li>
-</ul>
-</section>
+    <!-- Services Section -->
+    <section id="services">
 
-<section id="contact">
-<h2>Book a Cleaning Service</h2>
+        <article>
+            <h3>General Cleaning Service</h3>
+            <p>
+                Including cleaning the bathroom, garage and living room.
+            </p >
+        </article>
 
-<form id="booking-form">
-<label for="name">Name</label>
-<input type="text" id="name" name="name" required>
+        <article>
+            <h3>Medium Cleaning Service</h3>
+            <p>
+                We will clean the areas you want us to focus on.
+            </p >
+        </article>
 
-<label for="email">Email</label>
-<input type="email" id="email" name="email" required>
+        <article>
+            <h3>Advanced Cleaning Service</h3>
+            <p>
+                We will clean your house and create a clean and tidy environment.
+            </p >
+        </article>
 
-<label for="service">Service</label>
-<select id="service" name="service">
-    <option value="">Select a service</option>
-    <option value="basic">Basic Cleaning</option>
-    <option value="deep">Deep Cleaning</option>
-    <option value="move">Move-in / Move-out Cleaning</option>
-</select>
+    </section>
 
-    <button type="submit">Book Now</button>
-    <p id="message"></p>
 
-</form>
-</section>
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <h2>Our Pricing</h2>
 
-<section class="faq">
-<h2>Frequently Asked Question</h2>
-<h3>Do you bring your own cleaning supplies?</h3>
-<p>Yes,we bring our own cleaning supplies and equipment.</p>
+        <ul>
+            <li>Basic Cleaning: RM80</li>
+            <li>Deep Cleaning: RM150</li>
+            <li>Move-in Cleaning: RM250</li>
+        </ul>
+    </section>
 
-<h3>How long does a cleaning session take?</h3>
-<p>It usually takes 2 to 4 hours, depending on the size of your home.</p>
 
-<h3>Can I reschedule my booking?</h3>
-<p>Yes, please contact us at least 24 hours in advanced.</p>
-</section>
+    <!-- Order Calculator Section -->
+    <section id="calculator">
+
+        <h2>Order Calculator</h2>
+
+        <label for="calculator-service">
+            Choose a cleaning service:
+        </label>
+
+        <select id="calculator-service">
+            <option value="80">Basic Cleaning: RM80</option>
+            <option value="150">Deep Cleaning: RM150</option>
+            <option value="250">Move-in Cleaning: RM250</option>
+        </select>
+
+        <p id="service-description"></p >
+
+        <label for="quantity">
+            Number of services:
+        </label>
+
+        <input
+            type="number"
+            id="quantity"
+            min="1"
+            step="1"
+            placeholder="Enter quantity"
+        >
+
+        <button type="button" id="calculate">
+            Calculate
+        </button>
+        <button type="button" id="whatsapp-order">
+            Order Via whatsApp
+        </button>
+
+        <h3>Order Summary</h3>
+
+        <p id="result" aria-live="polite"></p >
+
+    </section>
+
+
+    <!-- Booking Section -->
+    <section id="contact">
+
+        <h2>Book a Cleaning Service</h2>
+
+        <form id="booking-form">
+
+            <label for="name">Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+            >
+
+            <label for="service">Service</label>
+
+            <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="basic">Basic Cleaning</option>
+                <option value="deep">Deep Cleaning</option>
+                <option value="move">Move-in / Move-out Cleaning</option>
+            </select>
+
+            <button type="submit">Book Now</button>
+            
+            <label for="order-details">Order Details</label>
+            <textarea id="order-details" readonly></textarea>
+
+               <button type="button" id="fill-booking">
+                  Fill Booking Form
+               </button>
+            <p id="message"></p >
+
+        </form>
+
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section class="faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Do you bring your own cleaning supplies?</h3>
+        <p>
+            Yes, we bring our own cleaning supplies and equipment.
+        </p >
+
+        <h3>How long does a cleaning session take?</h3>
+        <p>
+            It usually takes 2 to 4 hours, depending on the size of your home.
+        </p >
+
+        <h3>Can I reschedule my booking?</h3>
+        <p>
+            Yes, please contact us at least 24 hours in advance.
+        </p >
+
+    </section>
 
 </main>
-<footer></footer>
+
+<footer>
+    <p>&copy; 2026 HomeCare Cleaning Services</p >
+</footer>
+
 <script src="script.js"></script>
+
 </body>
 </html>
